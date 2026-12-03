@@ -11,7 +11,7 @@ three platforms:
 | macOS | a launchd agent (`user_level`) or daemon | nothing, or root |
 
 ```goose
-import service from "SorinS/servicegoose@v0.9.8";
+import service from "SorinS/goose-service@v0.9.8";
 
 fn main() {
     var c = service::config("goose-echo", "Goose echo", "Echoes, as a service");
